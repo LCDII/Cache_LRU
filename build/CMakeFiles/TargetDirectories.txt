@@ -1,0 +1,3 @@
+C:/Users/Lev/Cache_LRU/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Lev/Cache_LRU/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/Lev/Cache_LRU/build/sample/CMakeFiles/sample.dir

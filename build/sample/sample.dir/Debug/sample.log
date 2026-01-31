@@ -1,0 +1,5 @@
+﻿  Building Custom Rule C:/Users/Lev/Cache_LRU/sample/CMakeLists.txt
+  main.cpp
+C:\Users\Lev\Cache_LRU\include\LinkedList.h(98,1): warning C4715: DoublyLinkedList<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,int>::pop_back: значение возвращается не при всех путях выполнения
+C:\Users\Lev\Cache_LRU\include\LinkedList.h(80,1): warning C4715: DoublyLinkedList<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,int>::pop_front: значение возвращается не при всех путях выполнения
+  sample.vcxproj -> C:\Users\Lev\Cache_LRU\build\sample\Debug\sample.exe
