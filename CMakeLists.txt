@@ -10,4 +10,4 @@ set(INCLUDE "${CMAKE_CURRENT_SOURCE_DIR}/include")
 
 include_directories(${INCLUDE})
 
-add_subdirectory(sample)
+add_subdirectory(sample) 

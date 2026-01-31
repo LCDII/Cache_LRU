@@ -1,8 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"C:/Users/Lev/Cache_LRU/build/cmake_install.cmake",
-		"C:/Users/Lev/Cache_LRU/build/sample/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
